@@ -6,7 +6,7 @@ app = Flask(__name__)
 # --- إعدادات البوت ---
 CLIENT_ID = '1507551693125189722'
 CLIENT_SECRET = 'hyWgarW23r8gupXROqgWc6KFb5w-uM4T'
-REDIRECT_URI = 'http://localhost:5000/callback'
+REDIRECT_URI = 'https://ml7n.onrender.com/callback'
 WEBHOOK_URL = 'https://discord.com/api/webhooks/1507552810143711433/jFhBbQyJD-725ETrxRpsCko7a-ZG0BVx-g34ScmDQGX9OjoBsRMrSPjp2AG6A_ahvtLA'
 YOUR_WEBSITE_URL = 'https://ml7n.github.io/site/'
 
